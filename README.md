@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Areeba Ahmad! 👋
 
-<!--
-**aareebaahmad/aareebaahmad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | AI Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm exploring software development, artificial intelligence, and building innovative digital solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm Working On
+
+- Exploring AI-powered applications and intelligent automation.
+- Learning modern web development.
+- Building **ALPHA by AREEBA**, an AI Software Factory project.
+- Practicing by customizing and improving open-source projects.
+
+## 💻 Technologies I'm Exploring
+
+- Python
+- JavaScript
+- TypeScript
+- React
+- Next.js
+- HTML & CSS
+- AI and Automation
+
+## 📂 Featured Projects
+
+- **AI Chatbot:** An open-source learning and customization project based on Vercel's chatbot template.
+- **ALPHA by AREEBA:** My ongoing AI Software Factory project.
+
+## 🎯 My Goal
+
+To develop practical software solutions, continuously improve my technical skills, and build meaningful AI-powered products.
+
+## 📫 Connect With Me
+
+- GitHub: [@aareebaahmad](https://github.com/aareebaahmad)
+
+---
+
+*Always learning. Always building. 🚀*
